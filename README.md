@@ -48,8 +48,7 @@ The CLI needs a Google Places API key to reach the API — provision it with
 - `charly.yml` — the `goplaces:` candy entity: the `golang` require, the `env:`
   / `path_append:` wiring, the `run:` install step, the `check:` assertions, and
   the embedded `skill:` entity.
-- `CHANGELOG/` — per-CalVer release notes.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
